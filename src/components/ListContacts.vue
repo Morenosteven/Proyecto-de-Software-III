@@ -13,12 +13,6 @@
    //states composables
    const { contacList, msjEmpy, showEmpy } = useListaContacs()
 
-   //watchers
-   //watch(contacList, (newValue, oldValue) => {
-    //console.log(newValue, oldValue)
-    //showEmpy('No se encontro resultados')
-   //})
-
    watchEffect(() => {
     console.log(contacList.value)
     showEmpy('No se encontro resultados')
